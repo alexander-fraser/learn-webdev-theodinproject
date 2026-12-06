@@ -14,4 +14,20 @@ function getComputerChoice() {
     }
 }
 
+function getHumanChoice() {
+    let inputString = prompt("Choose rock, paper, or scissors: ");
+    switch (inputString) {
+        case "r":
+            return "rock";
+        case "p":
+            return "paper";
+        case "s":
+            return "scissors";
+        default:
+            console.log("invalid input");
+            break;
+    }
+}
+
 console.log(getComputerChoice());
+console.log(getHumanChoice());
